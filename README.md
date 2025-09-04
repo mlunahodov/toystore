@@ -4,7 +4,7 @@
 - **Matheus Oliveira de Luna** – RM555547  
 - **Guilherme Guimarães** - RM557074
 - **Celso Canaveze Teixeira Pinto** - RM556118
-- ** Thiago Moreno Matheus** - RM554507
+- **Thiago Moreno Matheus** - RM554507
 
 ---
 
