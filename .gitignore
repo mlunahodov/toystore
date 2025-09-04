@@ -1,0 +1,26 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options directory
+.vs/
+
+# Backup & temporary files
+*.tmp
+*.log
+*.backup
+*.bak
+*.swp
+*.DS_Store
+
+# Others
+*.vscode/
+*.vsconfig
+*.http

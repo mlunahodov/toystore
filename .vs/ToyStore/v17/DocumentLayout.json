@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|c:\\users\\canav\\onedrive\\\u00E1rea de trabalho\\cp4_brinquedos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|c:\\users\\canav\\onedrive\\\u00E1rea de trabalho\\cp4_brinquedos\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|c:\\users\\canav\\onedrive\\\u00E1rea de trabalho\\cp4_brinquedos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|c:\\users\\canav\\onedrive\\\u00E1rea de trabalho\\cp4_brinquedos\\models\\brinquedo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|solutionrelative:models\\brinquedo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|c:\\users\\canav\\onedrive\\\u00E1rea de trabalho\\cp4_brinquedos\\cp4_brinquedos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|solutionrelative:cp4_brinquedos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|c:\\users\\canav\\onedrive\\\u00E1rea de trabalho\\cp4_brinquedos\\controllers\\brinquedoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9AA4B4B1-B78E-4F40-BA49-F88B74E86756}|CP4_Brinquedos.csproj|solutionrelative:controllers\\brinquedoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Brinquedo.cs",
+              "DocumentMoniker": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\Models\\Brinquedo.cs",
+              "RelativeDocumentMoniker": "Models\\Brinquedo.cs",
+              "ToolTip": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\Models\\Brinquedo.cs",
+              "RelativeToolTip": "Models\\Brinquedo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T19:21:57.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CP4_Brinquedos.csproj",
+              "DocumentMoniker": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\CP4_Brinquedos.csproj",
+              "RelativeDocumentMoniker": "CP4_Brinquedos.csproj",
+              "ToolTip": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\CP4_Brinquedos.csproj",
+              "RelativeToolTip": "CP4_Brinquedos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-02T23:18:37.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T23:10:14.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BrinquedosController.cs",
+              "DocumentMoniker": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\Controllers\\BrinquedosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BrinquedosController.cs",
+              "ToolTip": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\Controllers\\BrinquedosController.cs",
+              "RelativeToolTip": "Controllers\\BrinquedosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T19:21:09.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T23:09:55.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\canav\\OneDrive\\\u00C1rea de Trabalho\\CP4_Brinquedos\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T23:08:58.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
